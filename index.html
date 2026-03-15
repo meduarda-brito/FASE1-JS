@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validação de form com JS</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+   <h1 class="titulo">Cadastro de Produtos - Essenza Cosméticos</h1>
+    <form id="form">
+        <label for="name">Nome do Produto:</label>
+        <input type="text" id="name" />
+
+        <label for="marca">Marca:</label>
+        <input type="text" id="marca" /> 
+
+        <label for="linha">Linha:</label>
+        <input type="text" id="linha" />
+        
+        <label for="codigo">Código:</label>
+        <input type="number" id="codigo" />
+
+        <label for="preco">Preço (R$):</label>
+        <input type="number" id="preco" name="preco" min="0" step="0.01" placeholder="R$ 0,00"/>
+
+        <label for="estoque">Quantidade em Estoque:</label>
+        <input type="number" id="estoque" min="0"/>
+
+        <label for="peso">Volume/Peso (ml):</label>
+        <input type="number" id="peso" />
+
+        <label for="fabricacao">Data de Fabricação:</label>
+        <input type="date" id="fabricacao" />
+
+        <label for="vencimento">Data de Vencimento:</label>
+        <input type="date" id="vencimento" />
+
+        <label for="categorias">Categoria</label>
+        <select name="categorias" id="categorias">
+            <option value="">Selecione o tipo de produto</option>
+            <option value="bijuteria">Bijuterias</option>
+            <option value="maquiagem">Maquiagem</option>
+            <option value="cabelos">Cuidados com Cabelo</option>
+            <option value="unhas">Cuidados com as Unhas</option>
+            <option value="acessorios">Acessórios</option>
+            <option value="corpo">Corpo (Perfume, Hidratante, ...)</option>
+            <option value="criancas">Para Crianças</option>
+        </select>
+
+        <label for="vegano">Produto é vegano?</label>
+        <select name="vegano" id="vegano">
+            <option value="">Selecione uma das opções</option>
+
+            <option value="sim">Sim</option>
+            <option value="nao">Não</option>
+        </select>
+    
+
+        <label for="descricao">Descrição do Produto:</label>
+        <textarea name="descricao" id="descricao"></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+</body>
+</html>
